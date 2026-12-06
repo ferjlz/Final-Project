@@ -1,5 +1,192 @@
 /* styles.css */
+html{
+	width: 100%;
+	height: 100%;
+	background-color: #000000;
+}
 
-* {
-	font-family: Arial;
+.jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.center-brown-textbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.brown-textbox {
+  background-color: #583407; 
+  color: #ffd700;
+  -webkit-text-fill-color: #ffd700;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;      
+  width: 100%;               
+  max-width: 800px;
+  height: 400px;
+  padding: 16px;
+  font-size: 50px;
+  border: 6px solid #b18700; 
+  border-radius: 8px;        
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.continue-button {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 350px;
+  right: 600px
+}
+
+.continue-button:hover {
+  background-color: #c29b19;
+}
+
+.center-gone-song-textbox {
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.gone-song-textbox {
+background-color: #583407; 
+  color: #ffd700;
+  -webkit-text-fill-color: #ffd700;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;      
+  width: 100%;               
+  max-width: 800px;
+  height: 200px;
+  padding: 16px;
+  font-size: 50px;
+  border: 6px solid #b18700; 
+  border-radius: 8px;        
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: fixed;
+  bottom: 100px;
+  right: 550px;
+ 
+}
+
+.next-world-button {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 130px;
+  right: 590px
+}
+
+.next-world-button:hover {
+  background-color: #c29b19;
+}
+
+.song-title-square {
+  width: 1400px;
+  height: 210px;
+  bottom: 800px;
+  right: 250px;
+  background-color: #583407;
+  position: absolute;
+  opacity: 0.5;
+  display: flex;
+  color: #ffd700;
+  font-family:"Jersey 10", sans-serif;
+  font-weight: 400;
+  font-size: 300px;
+  padding: 12px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.album-square {
+  width: 250px;
+  height: 250px;
+  bottom: 350px;
+  right: 1100px;
+  background-color: #583407;
+  position: absolute;
+  opacity: 0.5;
+  display: flex;
+  border:  30px solid #583407;
+  border-radius: 6px;
+  overflow: hidden;
+   margin: 0 auto;
+}
+
+.album-title-square {
+  width: 310px;
+  height: 50px;
+  bottom: 675px;
+  right: 1100px;
+  background-color: #583407;
+  position: absolute;
+  opacity: 0.5;
+  display: flex;
+  color: #ffd700;
+  font-family:"Jersey 10", sans-serif;
+  font-weight: 400;
+  font-size: 50px;
+  padding: 12px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.album-square img {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  object-fit: cover;
+}
+
+.album-background-square {
+  width: 1100px;
+  height:1100px;
+  bottom: 0px;
+  right: 400px;
+  position: absolute;
+  opacity: 1;
+  display: flex;
+  overflow: hidden;
+   margin: 0 auto;
 }
