@@ -252,3 +252,191 @@ background-color: #583407;
   justify-content: center;
   margin: 0 auto;
 }
+
+.next-world-button-v2 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 670px;
+  right: 1205px
+}
+
+.next-world-button-v2:hover {
+  background-color: #c29b19;
+}
+
+.album-title-square-v2 {
+  width: 300px;
+  height: 50px;
+  bottom: 775px;
+  right: 1100px;
+  background-color: #583407;
+  position: absolute;
+  opacity: 0.8;
+  display: flex;
+  color: #ffd700;
+  font-family:"Jersey 10", sans-serif;
+  font-weight: 400;
+  font-size: 50px;
+  padding: 12px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.next-world-button-v3 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 600px;
+  right: 1155px
+}
+
+.next-world-button-v3:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v4 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 525px;
+  right: 1190px
+}
+
+.next-world-button-v4:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v5 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 450px;
+  right: 1210px
+}
+
+.next-world-button-v5:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v6 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 375px;
+  right: 1187px
+}
+
+.next-world-button-v6:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v7 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 300px;
+  right: 1190px
+}
+
+.next-world-button-v7:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v8 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 225px;
+  right: 1145px
+}
+
+.next-world-button-v8:hover {
+  background-color: #c29b19;
+}
+
+.next-world-button-v9 {
+  display: inline-block;
+  background-color: #685d4f;
+  color: #ffd700;
+  padding: 12px 24px;
+  font-weight: 400;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-family: "Jersey 10", sans-serif;
+  border:  3px solid #a08e53;
+  border-radius: 6px;
+  cursor: pointer;
+  position: fixed;
+  bottom: 50px;
+  right: 500px
+}
+
+.next-world-button-v9:hover {
+  background-color: #c29b19;
+}
