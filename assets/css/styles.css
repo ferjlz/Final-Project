@@ -53,9 +53,9 @@ html{
   border:  3px solid #a08e53;
   border-radius: 6px;
   cursor: pointer;
-  position: fixed;
-  bottom: 350px;
-  right: 600px
+  position: relative;
+  bottom: -140px;
+  right: 170px;
 }
 
 .continue-button:hover {
